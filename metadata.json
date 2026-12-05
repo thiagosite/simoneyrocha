@@ -1,0 +1,6 @@
+{
+  "name": "O Toque da Verdade — Simoney Santos Rocha",
+  "description": "Landing page editorial oficial do livro O Toque da Verdade, de Simoney Santos Rocha. Uma jornada de fé, autoconhecimento, cura interior e propósito.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
